@@ -16,4 +16,5 @@ some quality of life macros for the Netwide Assembler for those in need,
 ## OPEN & CLOSE MACROS (OH YEAH THEY ALSO ARE 2-3 FOR OPEN AND JUST THE FD AS ARGUMENT FOR CLOSE) 🔥️
 ## ADDED MORE EXEC* MACROS 🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️
 ## CODE LOOKS A LITTLE BETTER 🔥️
+## THINGS LIKE O_RDONLY AND O_RDWR ARE NOW %DEFINE'D 🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️🐴️
 ### AND ALSO SOME MORE I PROBS FORGOT 🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️
