@@ -2,3 +2,18 @@
 some quality of life macros for the Netwide Assembler for those in need,
 
 ***Note*** *I split these up into multiple files so this can be a actual repo and you can include only the group you need*
+
+<hr>
+<hr>
+<hr>
+<hr>
+<hr>
+
+# NEW UPDATE 🐴️
+
+## ADDED SYSCALLS LIST (SYS_READ, SYS_WRITE, AS %DEFINE'd) 🔥️
+## ADDED READCC (READCC BUT WITH STUFF LIKE BEING ABLE TO CHOOSE FD) MACROS 🔥️
+## OPEN & CLOSE MACROS (OH YEAH THEY ALSO ARE 2-3 FOR OPEN AND JUST THE FD AS ARGUMENT FOR CLOSE) 🔥️
+## ADDED MORE EXEC* MACROS 🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️
+## CODE LOOKS A LITTLE BETTER 🔥️
+### AND ALSO SOME MORE I PROBS FORGOT 🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️🔥️

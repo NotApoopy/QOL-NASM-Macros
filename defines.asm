@@ -1,24 +1,24 @@
 ; these ones defines things in .data from .text,
 
-%macro DEFINEBYTES 2
+%macro DEFINEBYTES 2+
     section .data
         %1 db %2
     section .text
 %endmacro
 
-%macro RESERVEBYTES 2
+%macro RESERVEBYTES 2+
     section .bss
         %1 resb %2
     section .text
 %endmacro
 
-%macro DEFINEWORD 2
+%macro DEFINEWORD 2+
     section .data
         %1 dw %2
     section .text
 %endmacro
 
-%macro RESERVEWORD 2
+%macro RESERVEWORD 2+
     section .bss
         %1 resw %2
     section .text
