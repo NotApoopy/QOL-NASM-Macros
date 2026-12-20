@@ -10,6 +10,27 @@
 %define O_DIRECTORY   0x10000
 %define O_CLOEXEC	  0x80000
 
+%macro WRITE 3
+    
+    push rdi
+    push rsi
+    push rdx
+    push rcx
+    push r11
+
+    mov rax, 1
+    mov rdi, %1
+    mov rsi, %2
+    mov rdx, %3
+    syscall
+
+    pop r11
+    pop rcx
+    pop rdx
+    pop rsi
+    pop rdi
+%endmacro
+
 
 %macro exit 1           ; also you may need {} for some of these
     mov rax, 60         ; %0 IS macro arg count and %1-19034143924234 are arguments
